@@ -1,7 +1,7 @@
 CX articles go here
 
 ## Loose Thoughts
-## Onitial Proposals
+## Initial Proposals
 ## Adopted Proposals
 ## Early Documentation
 ## Mature Documentation
