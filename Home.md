@@ -1,7 +1,7 @@
 # Ideker Lab Service Wiki
 
 
-## [CX](#CX)
+## [CX](CX)
 ## SLAs
 ## Coding Conventions
 ## Elsa
