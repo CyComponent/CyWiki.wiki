@@ -1,7 +1,7 @@
 # Ideker Lab Service Wiki
 
 
-## [CX](CX)
+## [CX](https://github.com/bdemchak/WikiTest/wiki/CX)
 ## [SLAs](SLAs)
 ## [Coding Conventions](Coding Conventions)
 ## [Elsa](Elsa)
