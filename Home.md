@@ -7,6 +7,7 @@
 ## ELSA
 ## Services
 
+# Explanation
 This is a test Wiki for service discussions and for recording conventions and insights related to the Cytoscape Cyberinfrastructure (CI)
 
 It is broken into sections that can be realigned as discussions change and group conscientiousness shifts.
