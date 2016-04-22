@@ -2,10 +2,10 @@
 
 
 ## [CX](CX)
-## SLAs
-## Coding Conventions
-## Elsa
-## Services
+## [SLAs](SLAs)
+## [Coding Conventions](Coding Conventions)
+## [Elsa](Elsa)
+## [Services](Services)
 
 # Explanation
 This is a test Wiki for service discussions and for recording conventions and insights related to the Cytoscape Cyberinfrastructure (CI)
