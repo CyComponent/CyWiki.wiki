@@ -15,3 +15,5 @@ SLA articles go here
 ## Mature Documentation
 ... Create an article on a new page, put its title here, and link to it from here ...
 
+## Alternative Definitions
+[SLA](https://en.wikipedia.org/wiki/Symbionese_Liberation_Army)
